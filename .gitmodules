@@ -1,0 +1,9 @@
+[submodule "TikTokDashboards"]
+	path = TikTokDashboards
+	url = git@github.com:klexian/TikTokDashboards.git
+[submodule "techjam-fe"]
+	path = techjam-fe
+	url = git@github.com:gitaalekhyapaul/techjam-fe.git
+[submodule "techjam-be"]
+	path = techjam-be
+	url = git@github.com:gitaalekhyapaul/techjam-be.git
